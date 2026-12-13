@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+## Tech Stack
+![Python](https://img.shields.io/badge/Python-243B53?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-243B53?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-243B53?style=flat-square&logo=huggingface&logoColor=white)
+
+## Certifications
+![SQLD](https://img.shields.io/badge/SQLD-SQL%20Developer-486581?style=flat-square)
+
 <!--
 **uneejeon/uneejeon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
